@@ -1,2 +1,2 @@
 # Home #
-Welcome to the Yatzee Game wiki!
+Welcome to the Yahtzee Game wiki!
