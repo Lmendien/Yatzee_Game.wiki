@@ -1,2 +1,4 @@
 # Home #
-Welcome to the Yahtzee Game wiki!
+Technologies used:
+- SQL database
+- PHP
